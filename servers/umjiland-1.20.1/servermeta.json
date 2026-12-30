@@ -1,0 +1,30 @@
+{
+  "$schema": "file:///E:/%EC%97%84%EC%A7%87%EB%8B%98%EC%BB%A4%EB%AF%B8%EC%85%98%EB%9F%B0%EC%B3%90%ED%8C%8C%EC%9D%BC/umjiland-luncher/schemas/ServerMetaSchema.schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "name": "엄지랜드 (Minecraft 1.20.1)",
+    "description": "엄지랜드 베타 서버",
+    "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
+    "address": "localhost:25565",
+    "discord": {
+      "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+    },
+    "mainServer": false,
+    "autoconnect": false
+  },
+  "forge": {
+    "version": "47.3.22"
+  },
+"untrackedFiles": [
+    {
+      "appliesTo": ["files"],
+      "patterns": [
+        "options.txt",
+        "servers.dat",
+        "config/oculus.properties",
+        "config/embeddium-options.json"
+      ]
+    }
+  ]

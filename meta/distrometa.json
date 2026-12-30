@@ -1,0 +1,11 @@
+{
+  "$schema": "file:///E:/%EC%97%84%EC%A7%87%EB%8B%98%EC%BB%A4%EB%AF%B8%EC%85%98%EB%9F%B0%EC%B3%90%ED%8C%8C%EC%9D%BC/umjiland-luncher/schemas/DistroMetaSchema.schema.json",
+  "meta": {
+    "rss": "<LINK TO RSS FEED>",
+    "discord": {
+      "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+    }
+  }
+}

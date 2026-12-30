@@ -1,0 +1,103 @@
+{
+  "bakery:main/root": {
+    "criteria": {
+      "seeds": "2026-12-06 18:24:08 +0900"
+    },
+    "done": true
+  },
+  "farmersdelight:main/root": {
+    "criteria": {
+      "seeds": "2026-12-06 18:24:08 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:birch_forest": "2026-12-06 18:32:36 +0900",
+      "minecraft:bamboo_jungle": "2026-12-06 18:24:08 +0900",
+      "minecraft:beach": "2026-12-06 18:24:40 +0900",
+      "minecraft:dark_forest": "2026-12-06 18:32:38 +0900",
+      "minecraft:sparse_jungle": "2026-12-06 18:27:42 +0900",
+      "minecraft:lukewarm_ocean": "2026-12-06 18:27:38 +0900",
+      "minecraft:river": "2026-12-06 18:24:42 +0900",
+      "minecraft:forest": "2026-12-06 18:31:48 +0900",
+      "minecraft:deep_lukewarm_ocean": "2026-12-07 01:05:28 +0900",
+      "minecraft:old_growth_birch_forest": "2026-12-06 18:32:00 +0900",
+      "minecraft:savanna": "2026-12-06 18:31:10 +0900"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-06 18:24:09 +0900"
+    },
+    "done": true
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-06 18:27:54 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-12-06 18:30:05 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-06 18:30:56 +0900"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

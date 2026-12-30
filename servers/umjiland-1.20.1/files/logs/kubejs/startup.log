@@ -1,0 +1,12 @@
+[13:59:07] [INIT] KubeJS 2001.6.5-build.26; MC 2001 forge
+[13:59:07] [INIT] Loaded plugins:
+[13:59:07] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[13:59:07] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[13:59:07] [INIT] - pie.ilikepiefoo.AdditionsPlugin
+[13:59:07] [INIT] - pie.ilikepiefoo.compat.jei.JEIKubeJSPlugin
+[13:59:08] [INFO] Loaded script startup_scripts:custom_items.js in 0.067 s
+[13:59:08] [INFO] Loaded script startup_scripts:enhance_break_speed.js in 0.003 s
+[13:59:08] [INFO] example.js#5: Hello, World! (Loaded startup scripts)
+[13:59:08] [INFO] Loaded script startup_scripts:example.js in 0.002 s
+[13:59:08] [INFO] Loaded script startup_scripts:protect_blackjack_forge.js in 0.002 s
+[13:59:08] [INFO] Loaded 4/4 KubeJS startup scripts in 0.857 s with 0 errors and 0 warnings

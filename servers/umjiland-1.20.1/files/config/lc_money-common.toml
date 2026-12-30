@@ -1,0 +1,6 @@
+
+#LC Money prestige cycle settings
+[prestige]
+	#Use 5 minutes of playtime and a 7-minute window/cooldown. Keep false in production.
+	testMode = false
+
