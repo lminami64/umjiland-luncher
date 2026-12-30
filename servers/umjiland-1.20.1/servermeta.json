@@ -6,18 +6,13 @@
     "description": "엄지랜드 베타 서버",
     "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
     "address": "localhost:25565",
-    "discord": {
-      "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
-      "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
-      "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
-    },
-    "mainServer": false,
+    "mainServer": true,
     "autoconnect": false
   },
   "forge": {
     "version": "47.3.22"
   },
-"untrackedFiles": [
+  "untrackedFiles": [
     {
       "appliesTo": ["files"],
       "patterns": [
@@ -28,3 +23,4 @@
       ]
     }
   ]
+}
